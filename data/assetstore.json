@@ -1,16 +1,16 @@
 {
-  "fetchedAt": "2026-11-30T13:30:27.405Z",
+  "fetchedAt": "2026-12-01T20:56:35.812Z",
   "packages": {
     "anime": {
       "id": 354900,
       "url": "https://assetstore.unity.com/packages/vfx/shaders/zlz-anime-shader-354900",
       "version": "2.7.0",
-      "price": 54.99,
-      "listPrice": null,
-      "discount": null,
+      "price": 16.5,
+      "listPrice": 54.99,
+      "discount": 70,
       "currency": "USD",
       "rating": 5,
-      "reviews": 10,
+      "reviews": 11,
       "favourites": 194,
       "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/b3819d93-ffe7-49c6-91bf-b3d244799955.jpg"
     },
