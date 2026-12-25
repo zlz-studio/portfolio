@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T10:14:35.272Z",
+  "fetchedAt": "2026-12-25T10:23:58.741Z",
   "packages": {
     "anime": {
       "id": 354900,
@@ -10,7 +10,7 @@
       "discount": null,
       "currency": "USD",
       "rating": 5,
-      "reviews": 11,
+      "reviews": 12,
       "favourites": 182,
       "image": "https://assetstorev1-prd-cdn.unity3d.com/key-image/b3819d93-ffe7-49c6-91bf-b3d244799955.jpg"
     },
